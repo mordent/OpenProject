@@ -1,7 +1,7 @@
 mordent
 ===================
-[Java AI AX 프레임워크](https://drive.google.com/file/d/1aQdZqT9TI7ptM61nfJojJekqVECpGCLh/view?usp=sharing)<br/>
-[포트폴리오](https://drive.google.com/file/d/12spqpJskM88xU6Z4r9dMTfLLlkexllzx/view?usp=sharing)
+[Java AI AX 프레임워크](https://drive.google.com/file/d/1n2UM4jt-CmPfc-eJ_Xaxxux_nBM2Wq5z/view?usp=sharing)<br/>
+[개인 포트폴리오](https://drive.google.com/file/d/1iP5jpenZyU2bp9v6MPJ4EGBu2SxjWJTY/view?usp=sharing)
 ===================
 Open Project Repositories
 
