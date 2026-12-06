@@ -1,7 +1,7 @@
 mordent
 ===================
-[Java AI AX 프레임워크 NoRdAxe](https://drive.google.com/file/d/1STQSPym_NfZOa8_kRbrHtbZSuNxNkke1/view?usp=sharing)<br/>
-[개인 포트폴리오](https://drive.google.com/file/d/1iP5jpenZyU2bp9v6MPJ4EGBu2SxjWJTY/view?usp=sharing)
+[NoRdAxe 제조 분야 AI_AX 아키텍처 전략 프레임워크](https://drive.google.com/file/d/14Ib1m4MsWqy_Qngi3fdWfIKhlwebqVwU/view?usp=sharing)<br/>
+[개인 포트폴리오](https://drive.google.com/file/d/1F8tmOG_730yEsbSLBLAmLJlyRKbgZkji/view?usp=sharing)
 ===================
 Open Project Repositories
 
