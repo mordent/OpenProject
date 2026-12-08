@@ -1,7 +1,7 @@
 mordent
 ===================
 [LLM실무 가이드](https://drive.google.com/file/d/1Qje3d-fMvYESsSVh6TXlHq5sa5Bl2ro0/view?usp=sharing)<br/>
-[Java AI AX 프레임워크 NoRdAxe](https://drive.google.com/file/d/1STQSPym_NfZOa8_kRbrHtbZSuNxNkke1/view?usp=sharing)<br/>
+[Java AI AX 프레임워크 NoRdAxe](https://drive.google.com/file/d/14Ib1m4MsWqy_Qngi3fdWfIKhlwebqVwU/view?usp=sharing)<br/>
 [개인 포트폴리오](https://drive.google.com/file/d/1iP5jpenZyU2bp9v6MPJ4EGBu2SxjWJTY/view?usp=sharing)
 ===================
 Open Project Repositories
