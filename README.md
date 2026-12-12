@@ -1,9 +1,10 @@
 mordent
 ===================
-[01.LLM 책임과 한계](https://drive.google.com/file/d/1m8fFP0H_VtSvdxkXfG0X9kVXdfgBS1qi/view?usp=sharing)<br/>
-[02.NoRdAxe 소개](https://drive.google.com/file/d/1OJTw0AJ8Bczd0ukDIPcUvB2SLloNXeoA/view?usp=sharing)<br/>
-[03.NoRdAxe 전략](https://drive.google.com/file/d/1hsqz6WFUKqT9A6zl9WPlSeykeYxYC8IL/view?usp=sharing)
+[01.LLM 책임과 한계](https://drive.google.com/file/d/1-sSgKFqGw5X3l-mcUFurS6pRB-fOcQPC/view?usp=sharing)<br/>
+[02.NoRdAxe 소개](https://drive.google.com/file/d/1QU7AQjKmzucVunnajgxrnu530-p6YkA3/view?usp=sharing)<br/>
+[03.NoRdAxe 전략](https://drive.google.com/file/d/1lTTIK-6ZJpuYmr8KPyDlwiHJYB4-hJS2/view?usp=sharing)
 ===================
+
 Open Project Repositories
 
 DataTransfer
