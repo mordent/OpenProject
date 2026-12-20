@@ -1,6 +1,6 @@
 mordent
 ===================
-[01.LLM 책임과 한계](https://drive.google.com/file/d/1-sSgKFqGw5X3l-mcUFurS6pRB-fOcQPC/view?usp=sharing)<br/>
+[01.LLM 책임과 한계](https://drive.google.com/file/d/1e1Pp9qg-mah7JFT3OKOkWlR5Z9YkJv2N/view?usp=sharing)<br/>
 [02.NoRdAxe 소개](https://drive.google.com/file/d/1QU7AQjKmzucVunnajgxrnu530-p6YkA3/view?usp=sharing)<br/>
 [03.NoRdAxe 전략](https://drive.google.com/file/d/1lTTIK-6ZJpuYmr8KPyDlwiHJYB4-hJS2/view?usp=sharing)
 ===================
