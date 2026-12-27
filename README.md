@@ -11,13 +11,6 @@ mordent
 [이력](https://drive.google.com/file/d/1nRAARFl9aIUnv_dJ_GWeK3nj7WlVjWLo/view?usp=sharing)<br/>
 [포폴](https://drive.google.com/file/d/1LNxbIK73TE2qyOGfSlgkLFJFEqPtEHw4/view?usp=sharing)<br/>
 ===================
-
-Open Project Repositories
-
-DataTransfer
-===================
-C# Data Copy Project
-
 NoRdAxe
 ===================
 Non-stop operation,<br/>
