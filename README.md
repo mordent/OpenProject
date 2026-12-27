@@ -6,7 +6,7 @@ mordent
 [04.NoRdAxe 전략](https://drive.google.com/file/d/1MGLX6zdMNmzNFOWKxCzbxBCt6NLQJpn6/view?usp=sharing)<br/>
 [05.NoRdAxe 설계](https://drive.google.com/file/d/1NCpX8fMDfHcwHClPNLwaqNKrjLLgs6Mo/view?usp=sharing)
 ===================
-설계자
+설계자<br/>
 [소개](https://drive.google.com/file/d/18TrlUJU6hD-aI1AFIYWXI-WJyBxVvDXU/view?usp=sharing)<br/>
 [이력](https://drive.google.com/file/d/1nRAARFl9aIUnv_dJ_GWeK3nj7WlVjWLo/view?usp=sharing)<br/>
 [포폴](https://drive.google.com/file/d/1LNxbIK73TE2qyOGfSlgkLFJFEqPtEHw4/view?usp=sharing)<br/>
